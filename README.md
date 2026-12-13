@@ -2,7 +2,7 @@
 
 # Mohammed Yasin Shaik
 
-**Full-Stack & AI Application Developer** · Final-Year B.Tech CSE (2023–2027) · Guntur, India
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3000&pause=1200&color=F4F4F5&center=true&vCenter=true&width=620&lines=Full-Stack+%26+AI+Application+Developer;LLM+Pipelines+%C2%B7+RAG+Workflows+%C2%B7+TypeScript+%2F+Python;Final-Year+B.Tech+CSE+(2023%E2%80%932027)+%C2%B7+Guntur%2C+India" alt="Mohammed Yasin Shaik — Full-Stack & AI Application Developer" />
 
 <a href="https://mdyasin.xyz"><img src="https://img.shields.io/badge/Portfolio-mdyasin.xyz-111111?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.devassisthub.xyz/"><img src="https://img.shields.io/badge/Live_Product-DevAssistHub-18181B?style=flat-square&logo=googlechrome&logoColor=white" alt="DevAssistHub" /></a>
